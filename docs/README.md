@@ -64,6 +64,7 @@ family is the language-neutral contract, implemented identically in R and Python
 
 - **[Deposit quickstart](DEPOSIT_QUICKSTART.md)** — one page for unit focals: what to deposit, where, how (start here if you were told "deposit your stock")
 - [Governance proposal](GOVERNANCE_microdata_deposit.md) — the UNICEF microdata **archive** model: archive / catalogue / tool layers, stock vs flow, thematic domains, the review gate, access tiers
+- [Standard for promoted vintages](STANDARD_microdata_archive.md) — **draft, not ratified**: numbered rules the review gate cites, for naming, contents, documentation, integrity, access and retirement
 - Suggested reading order for DB-Managers participants: quickstart → governance → [ps toolbox](../scripts/ps/README.md) → [convention](../README.md#data-organization-convention)
 - [Data organization convention](../README.md#data-organization-convention) — the folder / naming architecture
 - [Provenance](../README.md#provenance) — the lineage: `jpazvd/datalib-dev` is the canonical generic package and paper home that this UNICEF adaptation is built **from**; [jpazvd/datalib](https://github.com/jpazvd/datalib) is its public release. Also where the Azevedo & Nguyen design draft sits
