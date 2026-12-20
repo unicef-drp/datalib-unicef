@@ -150,7 +150,7 @@ The Core Group **decides** gate outcomes; the Data Steward **operates** the
 checks and executes promotion. Per deposit:
 
 1. ☐ **Inventory** — folder listing captured; deposit logged (who, what, when, source location).
-2. ☐ **Naming** *(flow only)* — conforms to the `CCC_YYYY_SSSS_vNN_M[_vMM_A_HHHH]` grammar.
+2. ☐ **Naming** — every vintage to be promoted, stock or flow, conforms to the `CCC_YYYY_SSSS_vNN_M[_vMM_A_HHHH]` grammar. Stock keeps its own names in staging and is checked when a survey from it is conformed for promotion.
 3. ☐ **Reproducibility** *(where scripts provided)* — a non-author can re-run the preparation script from staging.
 4. ☐ **No breakage** — the deposit changed nothing outside its own staging folder.
 5. ☐ **Licence recorded** — producer terms noted per survey (MICS country-owned; DHS project terms; IPUMS conditions).
@@ -192,7 +192,7 @@ docs/pdf/README.md):
 
 | Role | Who | Accountable for |
 |---|---|---|
-| **Owner (Accountable)** | **Chief Statistician** | Ratifies the standard & resourcing; final arbiter. **Delegates process guidance** (see below). |
+| **Owner (Accountable)** | **Chief Statistician** | Resourcing; final arbiter. **Delegates process guidance** (see below). |
 | **Process Lead (Delegated)** | **A Unit Chief nominated by the Chief Statistician** | Guides the process day-to-day on the Chief Statistician's authority: chairs the Standards Board, sets cadence, unblocks, escalates only what needs the CS. |
 | **Standards Board** | All Unit Chiefs | Ratify the standard, the domain registry, promotion-to-production, and cross-unit priorities. |
 | **Microdata Core Group** | One deposit focal per unit + Data Steward (chair) | Draft standards; **decide** review-gate outcomes; converge variable transformations. |
@@ -205,9 +205,9 @@ The **Chief Statistician remains accountable** but **delegates the authority to
 guide this process to a nominated Unit Chief** (see
 [Current appointments](#current-appointments)). The Process Lead acts with the
 Chief Statistician's mandate — convening, prioritising, and deciding process
-matters. Only **standard ratification, resourcing, and unresolved cross-unit
-conflicts** return to the Chief Statistician. The delegation is **revocable and
-reassignable** at any time.
+matters. Only **resourcing and unresolved cross-unit conflicts** return to the
+Chief Statistician; the Standards Board ratifies the standard. The delegation is
+**revocable and reassignable** at any time.
 
 ## Decision rights (subsidiarity)
 
