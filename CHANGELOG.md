@@ -3,6 +3,52 @@
 All notable changes to **datalib-unicef**. Versioning follows [SemVer](https://semver.org/);
 commits follow Conventional Commits.
 
+## [Unreleased]
+
+Documentation only: no code change, and no version bump.
+
+### A draft Standard for promoted vintages
+
+[`docs/STANDARD_microdata_archive.md`](docs/STANDARD_microdata_archive.md) is new, at draft
+v0.5. **It is not ratified.** It sets out what a vintage must look like when it is promoted
+out of staging into the archive's canonical trees, and how it is kept afterwards. Its rules
+are numbered so that the review gate can cite them:
+
+- **N:** naming, including the start year, the survey's own acronym and pooled releases;
+- **C:** contents;
+- **D:** documentation;
+- **I:** integrity;
+- **A:** access and holds;
+- **R:** change and retirement.
+
+Each rule has a **Why** and a **Check**. Each also carries a label for where it comes from:
+
+- contract v1 and the README (in force);
+- the governance proposal;
+- the unmerged `datalib create` folder-plan work;
+- new.
+
+A Register records whether a pilot library followed each rule. An annex lists the survey
+folders that the pilot renamed, and why. The Standard is linked from the
+[documentation hub](docs/README.md).
+
+C1, N2, N5 and D2 come from the folder-plan work. They stay labelled *Proposed (branch)*
+until that work is merged.
+
+### Governance proposal: the naming check covers every vintage promoted
+
+Gate check 2 in [`docs/GOVERNANCE_microdata_deposit.md`](docs/GOVERNANCE_microdata_deposit.md)
+used to read "Naming *(flow only)*". It now applies to every vintage promoted, stock or flow.
+Stock keeps its own names in staging, and is checked when a survey from it is conformed for
+promotion.
+
+### Governance proposal: the Standards Board ratifies the standard
+
+The governance proposal gave the ratification of the standard both to the Chief Statistician
+(the Owner row of the roles table, and the delegation paragraph) and to the Standards Board
+(its own row, and the decision rights). It now gives it to the Standards Board alone. The
+Chief Statistician remains accountable for resourcing and is the final arbiter.
+
 ## [0.9.33] — 2026-08-01
 
 A version bump for a documentation defect, because the defect is *in* a published artefact.
